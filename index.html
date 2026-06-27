@@ -55,7 +55,7 @@
   .hero .note{color:var(--muted);font-size:13px;margin-top:14px}
 
   .phone{justify-self:center;width:min(310px,86vw);aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#000;box-shadow:0 34px 80px rgba(40,20,10,.22), 0 10px 26px rgba(40,20,10,.12);display:grid;place-items:center;color:#fff;text-align:center;font-weight:700}
-  .phone img{width:100%;height:100%;object-fit:cover;display:block}
+  .phone img,.phone video{width:100%;height:100%;object-fit:cover;display:block}
 
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;text-align:center}
@@ -122,7 +122,7 @@
       </div>
       <p class="note" data-i18n="hero.note">無料でちゃんと使える・完全オフライン・ウォーターマークなし</p>
     </div>
-    <div class="phone"><img src="screenshots/hero.png" alt="TripVlogで作った旅vlog" onerror="this.replaceWith(document.createTextNode('hero'))" /></div>
+    <div class="phone"><video src="screenshots/hero.mp4" poster="screenshots/hero_poster.jpg" autoplay muted loop playsinline></video></div>
   </div>
 </header>
 
@@ -176,7 +176,7 @@
     <h2 data-i18n="gal.h2">こんな仕上がりに</h2>
     <p class="lead" data-i18n="gal.lead">撮るだけで、ここまで自動。（画像はアプリの実画面）</p>
     <div class="gallery">
-      <div class="shot"><div class="frame"><img src="screenshots/IMG_8991.PNG" alt="" onerror="this.replaceWith(document.createTextNode('IMG_8991'))"></div><p data-i18n="g1">場所・国旗・一言が自動で</p></div>
+      <div class="shot"><div class="frame"><img src="screenshots/hero.png" alt="" onerror="this.replaceWith(document.createTextNode('hero'))"></div><p data-i18n="g1">場所・国旗・一言が自動で</p></div>
       <div class="shot"><div class="frame"><img src="screenshots/today.png" alt="" onerror="this.replaceWith(document.createTextNode('today'))"></div><p data-i18n="g2">その日の記録を自動でまとめ</p></div>
       <div class="shot"><div class="frame"><img src="screenshots/map_card.png" alt="" onerror="this.replaceWith(document.createTextNode('map_card'))"></div><p data-i18n="g3">地図エンドカード</p></div>
       <div class="shot"><div class="frame"><img src="screenshots/titlecard_card.png" alt="" onerror="this.replaceWith(document.createTextNode('titlecard'))"></div><p data-i18n="g4">冒頭のタイトルカード</p></div>
