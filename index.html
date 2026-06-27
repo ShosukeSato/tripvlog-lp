@@ -54,10 +54,8 @@
   .hero .cta-row{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
   .hero .note{color:var(--muted);font-size:13px;margin-top:14px}
 
-  .phone{justify-self:center;width:min(300px,82vw);aspect-ratio:9/19.5;border-radius:42px;background:#111;padding:11px;box-shadow:var(--shadow);position:relative}
-  .phone::before{content:"";position:absolute;top:16px;left:50%;transform:translateX(-50%);width:42%;height:24px;background:#111;border-radius:0 0 16px 16px;z-index:2}
-  .phone .screen{width:100%;height:100%;border-radius:32px;overflow:hidden;background:linear-gradient(160deg,#fde7df,#f7d3c6 55%,#efd9b9);display:grid;place-items:center;color:#b06a52;font-weight:700;text-align:center;padding:20px}
-  .phone .screen img{width:100%;height:100%;object-fit:cover;display:block}
+  .phone{justify-self:center;width:min(310px,86vw);aspect-ratio:9/16;border-radius:28px;overflow:hidden;background:#000;box-shadow:0 34px 80px rgba(40,20,10,.22), 0 10px 26px rgba(40,20,10,.12);display:grid;place-items:center;color:#fff;text-align:center;font-weight:700}
+  .phone img{width:100%;height:100%;object-fit:cover;display:block}
 
   .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
   .step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;text-align:center}
@@ -73,7 +71,7 @@
 
   .gallery{display:flex;gap:18px;overflow-x:auto;padding:6px 0 14px;scroll-snap-type:x mandatory}
   .gallery .shot{flex:none;width:230px;scroll-snap-align:center}
-  .gallery .shot .frame{border-radius:28px;overflow:hidden;border:1px solid var(--line);background:linear-gradient(160deg,#fde7df,#eedfce);aspect-ratio:9/19.5;display:grid;place-items:center;color:#b06a52;font-weight:600;padding:16px;text-align:center}
+  .gallery .shot .frame{border-radius:24px;overflow:hidden;background:#0d0d0d;aspect-ratio:9/19.5;display:grid;place-items:center;color:#fff;font-weight:600;padding:16px;text-align:center;box-shadow:0 14px 34px rgba(40,20,10,.12)}
   .gallery .shot .frame img{width:100%;height:100%;object-fit:cover}
   .gallery .shot p{text-align:center;color:var(--muted);font-size:13px;margin:10px 0 0}
 
@@ -124,9 +122,7 @@
       </div>
       <p class="note" data-i18n="hero.note">無料でちゃんと使える・完全オフライン・ウォーターマークなし</p>
     </div>
-    <div class="phone">
-      <div class="screen"><img src="screenshots/street3.PNG" alt="TripVlogで作った旅vlog" onerror="this.replaceWith(document.createTextNode('hero'))" /></div>
-    </div>
+    <div class="phone"><img src="screenshots/hero.png" alt="TripVlogで作った旅vlog" onerror="this.replaceWith(document.createTextNode('hero'))" /></div>
   </div>
 </header>
 
