@@ -79,11 +79,10 @@
   .badge{display:block;width:max-content;font-size:12px;font-weight:800;letter-spacing:.06em;padding:5px 12px;border-radius:999px;margin:0 auto 16px}
   .badge.free{background:#eaf6ec;color:#2e8b50}.badge.pro{background:#faf1dd;color:#a87d1e}
 
-  .gallery{display:flex;gap:18px;overflow-x:auto;padding:6px 0 14px;scroll-snap-type:x mandatory}
-  .gallery .shot{flex:none;width:230px;scroll-snap-align:center}
-  .gallery .shot .frame{border-radius:24px;overflow:hidden;background:#0d0d0d;aspect-ratio:9/19.5;display:grid;place-items:center;color:#fff;font-weight:600;padding:16px;text-align:center;box-shadow:0 14px 34px rgba(40,20,10,.12)}
-  .gallery .shot .frame img{width:100%;height:100%;object-fit:cover}
-  .gallery .shot p{text-align:center;color:var(--muted);font-size:13px;margin:10px 0 0}
+  .gallery{display:flex;gap:20px;overflow-x:auto;padding:6px 4px 18px;scroll-snap-type:x mandatory;align-items:flex-start}
+  .gallery .shot{flex:none;scroll-snap-align:center}
+  .gallery .shot img{height:clamp(380px,50vw,470px);width:auto;display:block;border-radius:22px;background:#0d0d0d;box-shadow:0 14px 34px rgba(40,20,10,.14)}
+  .gallery .shot p{text-align:center;color:var(--muted);font-size:13px;margin:10px auto 0;max-width:240px}
 
   .why{max-width:760px;margin:0 auto;text-align:center}
   .why .quote{font-size:clamp(20px,3vw,27px);font-weight:800;line-height:1.5;margin:0 0 18px}
@@ -102,8 +101,8 @@
   .reveal.in{opacity:1;transform:none}
   .feat,.step{transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
   .feat:hover,.step:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(40,20,10,.10);border-color:#e7d8cf}
-  .gallery .shot .frame{transition:transform .22s ease,box-shadow .22s ease}
-  .gallery .shot:hover .frame{transform:translateY(-4px) scale(1.012);box-shadow:0 24px 46px rgba(40,20,10,.18)}
+  .gallery .shot img{transition:transform .22s ease,box-shadow .22s ease}
+  .gallery .shot:hover img{transform:translateY(-4px) scale(1.012);box-shadow:0 24px 46px rgba(40,20,10,.18)}
   .hero .phone{box-shadow:0 40px 90px rgba(226,83,63,.18),0 12px 30px rgba(40,20,10,.16)}
   .langbtn:active{transform:scale(.96)}
   @media (prefers-reduced-motion: reduce){ .reveal{opacity:1 !important;transform:none !important;transition:none} }
@@ -197,12 +196,12 @@
     <h2 data-i18n="gal.h2">こんな仕上がりに</h2>
     <p class="lead" data-i18n="gal.lead">撮るだけで、ここまで自動。（画像はアプリの実画面）</p>
     <div class="gallery">
-      <div class="shot"><div class="frame"><img src="screenshots/hero.png" alt="" onerror="this.replaceWith(document.createTextNode('hero'))"></div><p data-i18n="g1">場所・国旗・一言が自動で</p></div>
-      <div class="shot"><div class="frame"><img src="screenshots/today.png" alt="" onerror="this.replaceWith(document.createTextNode('today'))"></div><p data-i18n="g2">その日の記録を自動でまとめ</p></div>
-      <div class="shot"><div class="frame"><img src="screenshots/map_card.png" alt="" onerror="this.replaceWith(document.createTextNode('map_card'))"></div><p data-i18n="g3">地図エンドカード</p></div>
-      <div class="shot"><div class="frame"><img src="screenshots/titlecard_card.png" alt="" onerror="this.replaceWith(document.createTextNode('titlecard'))"></div><p data-i18n="g4">冒頭のタイトルカード</p></div>
-      <div class="shot"><div class="frame"><img src="screenshots/cards.png" alt="" onerror="this.replaceWith(document.createTextNode('cards'))"></div><p data-i18n="g5">カード・BGMをワンタップ設定</p></div>
-      <div class="shot"><div class="frame"><img src="screenshots/export.png" alt="" onerror="this.replaceWith(document.createTextNode('export'))"></div><p data-i18n="g6">1タップ書き出し＆総集編</p></div>
+      <div class="shot"><img src="screenshots/hero.png" alt="場所・国旗・一言が自動で入った旅vlog"><p data-i18n="g1">場所・国旗・一言が自動で</p></div>
+      <div class="shot"><img src="screenshots/today.png" alt="その日の記録"><p data-i18n="g2">その日の記録を自動でまとめ</p></div>
+      <div class="shot"><img src="screenshots/map_card.png" alt="地図エンドカード"><p data-i18n="g3">地図エンドカード</p></div>
+      <div class="shot"><img src="screenshots/titlecard_card.png" alt="冒頭タイトルカード"><p data-i18n="g4">冒頭のタイトルカード</p></div>
+      <div class="shot"><img src="screenshots/cards.png" alt="カード・BGMの設定"><p data-i18n="g5">カード・BGMをワンタップ設定</p></div>
+      <div class="shot"><img src="screenshots/export.png" alt="1タップ書き出しと総集編"><p data-i18n="g6">1タップ書き出し＆総集編</p></div>
     </div>
   </div>
 </section>
